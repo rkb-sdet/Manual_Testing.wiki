@@ -21,7 +21,7 @@ graph TD
 <p>Here the mindset differs, i.e. The normal person testing the TV will test the TV at a high level and won’t worry until any complex problems pops up. Where as the professional Tester at the TV company who is Testing these TV before delivering to the customer, which check the TVs in all cases with an intention of not missing any problems before delivering them to the customers.</p>
 
 ## So, what is a Software Testing then? 
-<p>nstead of performing testing on a  new Television, if you are performing Testing on a Software, it is known as a <b>Software Testing</b>.  Hence in Software Testing, you will check whether your Software is working properly or not.</p>
+<p>Instead of performing testing on a  new Television, if you are performing Testing on a Software, it is known as a <b>Software Testing</b>.  Hence in Software Testing, you will check whether your Software is working properly or not.</p>
 
 OK, but what is a <b>Software</b>?
 
