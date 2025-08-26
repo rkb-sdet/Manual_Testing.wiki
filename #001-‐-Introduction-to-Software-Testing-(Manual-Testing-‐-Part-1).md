@@ -50,11 +50,11 @@ If *testing* is applied to a **software product**, it becomes **software testing
 ## 4. Purpose of Software Testing
 
 - **Why Testing is Required?**
-✔ To identify and fix problems **before release**.
-✔ To deliver a **bug-free (quality) software**.
-✔ To increase customer trust \& satisfaction.
-✔ To enable smooth business operations \& revenue.
-- **Quality = Bug-Free Software.**
+  - ✔ To identify and fix problems **before release**.
+  - ✔ To deliver a **bug-free (quality) software**.
+  - ✔ To increase customer trust \& satisfaction.
+  - ✔ To enable smooth business operations \& revenue.
+  - **Quality = Bug-Free Software.**
 
 ***
 
@@ -149,21 +149,26 @@ Just like you **cannot test a bike** without first learning to drive it, you **c
 
 ## 🎯 Interview Tips Based on Session
 
-1. **Q: What is Software Testing?**
+1. **Q: What is Software Testing?** <br/>
 A process of verifying a software application against requirements with the goal of improving quality by finding and fixing defects before release.
+
 2. **Q: Difference between End User activity vs Tester activity?**
     - *End User*: Just uses the product for personal purpose (checks basics).
     - *Tester*: Intentionally checks all aspects of product to identify hidden bugs (thousands of test conditions).
+
 3. **Q: Why is Software Testing important?**
     - Improves quality.
     - Prevents revenue/reputation loss.
     - Ensures customer satisfaction.
     - Reduces risk of failures, legal issues, or even loss of life.
+
 4. **Q: Difference between Software and Application?**
     - Software: Broad term, includes OS, drivers, etc.
     - Application: Subset of Software designed for end-user tasks.
-5. **Q: First step when a tester receives a project?**
+
+5. **Q: First step when a tester receives a project?** <br/>
 → Understand the application (via self-exploration, client demo, documents, online sources).
+
 6. **Q: What is Domain Knowledge and why is it important?**
     - Domain knowledge = Understanding industry-related terminologies \& processes.
     - Helps testers design meaningful test cases and spot defects end-users might face.
